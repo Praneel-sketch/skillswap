@@ -11,7 +11,7 @@ A database for a platform where people offer to teach the skills they know, ask 
 
 ## Why a graph
 
-Matching learners to teachers, finding mutual swaps (A teaches B while B teaches A) and recommending teachers each take a chain of joins in SQL. In Cypher, each one is a single pattern.
+Matching learners to teachers, finding mutual swaps (A teaches B while B teaches A), three-way swap cycles and skill recommendations each take a chain of joins in SQL. In Cypher, each one is a single pattern. The scripts also derive two extra relationships from the data: `CAN_TEACH` (the match graph) and `MENTORED` (teacher-to-learner chains from completed sessions).
 
 ## Run it
 
